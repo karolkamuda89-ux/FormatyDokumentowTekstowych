@@ -1,0 +1,31 @@
+[
+    {
+        "ticketNumber": "123456789",
+        "departure": {
+            "station": "Warszawa Centralna",
+            "time": "2025-12-01T08:30:00",
+            "platform": "5"
+        },
+        "arrival": {
+            "station": "Kraków Główny",
+            "time": "2025-12-01T12:00:00",
+            "platform": "10"
+        },
+        "passenger": {
+            "name": "Jan Kowalski",
+            "age": 30,
+            "seat": "12A",
+            "ticketClass": "First Class"
+        },
+        "price": {
+            "amount": 150.50,
+            "currency": "PLN"
+        },
+        "trainDetails": {
+            "trainType": "Express",
+            "trainNumber": "EC 123",
+            "carriages": 10
+        },
+        "isReturnTicket": false
+    }
+]

@@ -1,0 +1,22 @@
+<transport>
+  <vehicle type="samochód" brand="Toyota">
+    <model>Corolla</model>
+    <year>2020</year>
+    <fuel>benzyna</fuel>
+    <mileage>35000 km</mileage>
+  </vehicle>
+
+  <vehicle type="rower" brand="Giant">
+    <model>Escape 3</model>
+    <year>2022</year>
+    <fuel>brak</fuel>
+    <mileage>500 km</mileage>
+  </vehicle>
+
+  <vehicle type="samolot" brand="Boeing">
+    <model>737</model>
+    <year>2018</year>
+    <fuel>turbojet</fuel>
+    <mileage>500000 km</mileage>
+  </vehicle>
+</transport>

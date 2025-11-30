@@ -1,0 +1,21 @@
+{
+"brand": "Dell",
+"model": "Inspiron 15",
+"year": 2023,
+"isTouchscreen": false,
+"devices": ["touchpad","webcam"]
+}
+{
+"brand": "Lenovo",
+"model": "Yoga 15",
+"year": 2021,
+"isTouchscreen": false,
+"devices": ["touchpad","webcam"]
+}
+{
+"brand": "Samsung",
+"model": "Samsung 15",
+"year": 2024,
+"isTouchscreen": false,
+"devices": ["touchpad","webcam"]
+}

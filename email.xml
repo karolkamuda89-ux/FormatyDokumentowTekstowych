@@ -1,0 +1,12 @@
+<email>
+  <sender>jan.kowalski@example.com</sender>
+  <recipient>anna.nowak@example.com</recipient>
+  <subject>Spotkanie biznesowe w przyszłym tygodniu</subject>
+  <body>
+    <text>Witaj Anno,</text>
+    <text>Chciałbym umówić się na spotkanie w przyszłym tygodniu, aby omówić szczegóły naszej współpracy.</text>
+    <text>Proszę o informację, który dzień Ci odpowiada.</text>
+    <text>Pozdrawiam,</text>
+    <text>Jan Kowalski</text>
+  </body>
+</email>
